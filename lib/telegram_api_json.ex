@@ -308,6 +308,7 @@ defmodule TelegramApiJson do
     post_ts = [
       "Returns information about the created topic as a ",
       "Returns basic information about the bot in form of a ",
+      "Returns information about the bot in form of a ",
       "Returns the uploaded "
     ]
 
